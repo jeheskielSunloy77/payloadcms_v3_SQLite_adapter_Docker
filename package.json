@@ -17,13 +17,13 @@
   "dependencies": {
     "@libsql/client": "^0.14.0",
     "@payloadcms/db-sqlite": "^3.1.0",
-    "@payloadcms/next": "^3.1.0",
+    "@payloadcms/next": "^3.78.0",
     "@payloadcms/payload-cloud": "latest",
     "@payloadcms/richtext-lexical": "^3.1.0",
     "cross-env": "^7.0.3",
     "graphql": "^16.9.0",
-    "next": "15.0.0",
-    "payload": "^3.1.0",
+    "next": "15.5.10",
+    "payload": "^3.75.0",
     "react": "19.0.0-rc-65a56d0e-20241020",
     "react-dom": "19.0.0-rc-65a56d0e-20241020",
     "sharp": "0.32.6"
